@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>คำนวณเพชร Honkai Star Rail</title>
+  <link rel="stylesheet" href="HRS.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>คำนวณเพชร (Stellar Jade) (สร้างโดย ธราดล สาขา)</h1>
+    <p>ใส่ข้อมูลเพื่อดูจำนวน Roll, Pity และโอกาสออก 5★</p>
+
+    <label>จำนวนเพชร (Stellar Jade):</label>
+    <input type="number" id="jade" placeholder="เช่น 8000">
+
+    <label>จำนวนตั๋วกาชา (Star Rail Pass):</label>
+    <input type="number" id="ticket" placeholder="เช่น 10">
+
+    <label>จำนวนครั้งที่หมุนไปแล้ว (Pity ปัจจุบัน):</label>
+    <input type="number" id="currentPity" placeholder="เช่น 30">
+
+    <label>สถานะเรทอัพ (50/50 หรือ การันตี):</label>
+    <select id="rateStatus">
+      <option value="50">50/50</option>
+      <option value="guaranteed">การันตี</option>
+    </select>
+
+    <button onclick="calculate()">คำนวณ</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="HRS.js"></script>
+</body>
+</html>
+
+
+
